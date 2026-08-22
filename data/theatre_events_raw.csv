@@ -1,0 +1,631 @@
+event_id,show_name,venue,category,show_date,ticket_price,rating,reviews,seats_available
+EVT-1000,The Lion King,Lyceum Theatre,Musical,08/11/2024,£85,3.7,11,87
+EVT-1001,Wicked,Apollo Victoria Theatre,Musical,21-06-2024,£65,3.8,40,20
+EVT-1002,Hamilton,Victoria Palace,Musical,2024-06-12,£25,4.1,9,187
+EVT-1003,Les Miserables,Sondheim,Musical,25-04-2024,£45,3.8,13,131
+EVT-1004,Phantom of the Opera,Her Majestys Theatre,Musical,2024-02-26,£120,4.5,116,198
+EVT-1005,Mamma Mia,Novello Theatre,Musical,04-01-2024,95,4.1,46,3
+EVT-1006,Matilda,Cambridge Theatre,Musical,26-02-2024,£75.00,4.9,259,14
+EVT-1007,The Book of Mormon,Prince of Wales Theatre,Musical,25-12-2024,95 GBP,4.6,155,23
+EVT-1008,Harry Potter,Palace Theatre,Play,15/09/2024,£120,,110,128
+EVT-1009,The Mousetrap,St Martins Theatre,Play,19-11-2024,£95,4.7,15,40
+EVT-1010,The Lion King,Lyceum Theatre,Musical,2024-01-16,£85.00,4.5,178,34
+EVT-1011,Wicked,Apollo Victoria Theatre,Musical,01/03/2024,25,3.9,8,14
+EVT-1012,Hamilton,Victoria Palace Theatre,Musical,20-01-2024,45,3.7,185,142
+EVT-1013,Les Miserables,Sondheim Theatre,Musical,19-11-2024,£55.00,4.7,200,133
+EVT-1014,Phantom of the Opera,Her Majestys,Musical,2024-11-26,55 GBP,4.9,63,26
+EVT-1015,Mamma Mia,Novello,Musical,03/09/2024,£120,4.1,50,50
+EVT-1016,Matilda,Cambridge Theatre,Musical,24-06-2024,95,5.0,656,38
+EVT-1017,The Book of Mormon,Prince of Wales Theatre,Musical,17/05/2024,35,5.0,105,86
+EVT-1018,Harry Potter,Palace Theatre,Play,19/01/2024,£65,4.2,160,67
+EVT-1019,The Mousetrap,St Martins Theatre,Play,06-01-2024,85,4.5,153,143
+EVT-1020,The Lion King,Lyceum,Musical,16-06-2024,£25.00,4.5,3,194
+EVT-1021,Wicked,Apollo Victoria Theatre,Musical,09-04-2024,£45,4.9,29,184
+EVT-1022,Hamilton,Victoria Palace Theatre,Musical,03-10-2024,120 GBP,5.0,145,112
+EVT-1023,Les Miserables,Sondheim Theatre,Musical,2024-12-05,£35.00,4.0,85,47
+EVT-1024,Phantom of the Opera,Her Majestys Theatre,Musical,2024-08-01,£45,3.7,457,83
+EVT-1025,Mamma Mia,Novello Theatre,Musical,2024-09-03,£45,4.0,132,162
+EVT-1026,Matilda,Cambridge Theatre,Musical,01/04/2024,£120,4.0,272,194
+EVT-1027,The Book of Mormon,Prince of Wales Theatre,Musical,27/12/2024,£25,3.9,722,108
+EVT-1028,Harry Potter,Palace Theatre,Play,02-11-2024,45 GBP,4.5,399,60
+EVT-1029,The Mousetrap,St Martins Theatre,Play,17-01-2024,£45,3.9,429,123
+EVT-1030,The Lion King,Lyceum Theatre,Musical,14/01/2024,£120.00,4.8,69,159
+EVT-1031,Wicked,Apollo Victoria Theatre,Musical,25-02-2024,£85.00,4.9,14,113
+EVT-1032,Hamilton,Victoria Palace Theatre,Musical,2024-11-10,75,4.5,242,175
+EVT-1033,Les Miserables,Sondheim Theatre,Musical,2024-07-26,£85.00,4.9,143,56
+EVT-1034,Phantom of the Opera,Her Majestys Theatre,Musical,14/08/2024,£55.00,4.0,94,65
+EVT-1035,Mamma Mia,Novello Theatre,Musical,2024-03-25,85,4.8,393,48
+EVT-1036,Matilda,Cambridge,Musical,2024-06-11,55 GBP,4.7,48,4
+EVT-1037,The Book of Mormon,Prince of Wales Theatre,Musical,2024-04-15,£85,3.7,698,105
+EVT-1038,Harry Potter,Palace,Play,26-03-2024,£45.00,,657,22
+EVT-1039,The Mousetrap,St Martins Theatre,Play,26/01/2024,£120,3.9,19,88
+EVT-1040,The Lion King,Lyceum Theatre,Musical,16/01/2024,£95.00,4.2,261,194
+EVT-1041,Wicked,Apollo Victoria,Musical,2024-09-14,£45.00,4.0,777,196
+EVT-1042,Hamilton,Victoria Palace,Musical,23/05/2024,65,4.8,60,137
+EVT-1043,Les Miserables,Sondheim Theatre,Musical,05/08/2024,45 GBP,4.9,577,127
+EVT-1044,Phantom of the Opera,Her Majestys Theatre,Musical,2024-03-01,£55,4.9,97,160
+EVT-1045,Mamma Mia,Novello Theatre,Musical,13-12-2024,95 GBP,3.6,192,80
+EVT-1046,Matilda,Cambridge Theatre,Musical,2024-10-26,£95.00,4.2,236,113
+EVT-1047,The Book of Mormon,Prince of Wales Theatre,Musical,25/05/2024,£95,4.4,171,98
+EVT-1048,Harry Potter,Palace Theatre,Play,24/07/2024,55 GBP,3.9,227,22
+EVT-1049,The Mousetrap,St Martins Theatre,Play,17/01/2024,120,4.0,451,176
+EVT-1050,The Lion King,Lyceum,Musical,19/09/2024,£55,4.9,601,82
+EVT-1051,Wicked,Apollo Victoria Theatre,Musical,25-12-2024,£65.00,4.9,304,38
+EVT-1052,Hamilton,Victoria Palace Theatre,Musical,2024-07-14,65 GBP,4.8,86,145
+EVT-1053,Les Miserables,Sondheim,Musical,2024-12-17,120 GBP,4.6,15,177
+EVT-1054,Phantom of the Opera,Her Majestys Theatre,Musical,06/05/2024,£35.00,4.1,335,70
+EVT-1055,Mamma Mia,Novello Theatre,Musical,2024-12-19,£120.00,4.1,473,38
+EVT-1056,Matilda,Cambridge Theatre,Musical,26/02/2024,£45.00,4.7,272,130
+EVT-1057,The Book of Mormon,Prince of Wales Theatre,Musical,24/09/2024,120,4.7,762,172
+EVT-1058,Harry Potter,Palace Theatre,Play,2024-05-11,£65,4.5,15,46
+EVT-1059,The Mousetrap,St Martins Theatre,Play,2024-01-21,£120.00,4.6,493,73
+EVT-1060,The Lion King,Lyceum Theatre,Musical,26/08/2024,95 GBP,4.0,175,100
+EVT-1061,Wicked,Apollo Victoria Theatre,Musical,17-06-2024,£120,4.4,63,140
+EVT-1062,Hamilton,Victoria Palace Theatre,Musical,2024-02-19,£45.00,4.1,539,108
+EVT-1063,Les Miserables,Sondheim Theatre,Musical,01/06/2024,65,4.1,276,85
+EVT-1064,Phantom of the Opera,Her Majestys Theatre,Musical,09/02/2024,£25.00,3.6,400,196
+EVT-1065,Mamma Mia,Novello Theatre,Musical,23-05-2024,65 GBP,4.8,56,77
+EVT-1066,Matilda,Cambridge Theatre,Musical,13/03/2024,120 GBP,4.5,192,91
+EVT-1067,The Book of Mormon,Prince of Wales Theatre,Musical,2024-10-02,95,4.0,338,132
+EVT-1068,Harry Potter,Palace Theatre,Play,15-07-2024,£120.00,4.7,466,191
+EVT-1069,The Mousetrap,St Martins Theatre,Play,2024-02-18,35 GBP,4.9,85,165
+EVT-1070,The Lion King,Lyceum Theatre,Musical,23-12-2024,£25,4.7,122,144
+EVT-1071,Wicked,Apollo Victoria Theatre,Musical,06/02/2024,£25,4.5,54,114
+EVT-1072,Hamilton,Victoria Palace Theatre,Musical,22-11-2024,120,4.5,106,95
+EVT-1073,Les Miserables,Sondheim Theatre,Musical,26/02/2024,45,4.0,85,21
+EVT-1074,Phantom of the Opera,Her Majestys Theatre,Musical,09/05/2024,65 GBP,3.7,80,154
+EVT-1075,Mamma Mia,Novello,Musical,22/09/2024,120 GBP,4.9,12,25
+EVT-1076,Matilda,Cambridge Theatre,Musical,20/03/2024,£55.00,4.2,192,77
+EVT-1077,The Book of Mormon,Prince of Wales,Musical,14/10/2024,95 GBP,4.5,372,106
+EVT-1078,Harry Potter,Palace Theatre,Play,2024-03-19,35 GBP,4.1,4,184
+EVT-1079,The Mousetrap,St Martins Theatre,Play,2024-10-12,25,4.2,87,108
+EVT-1080,The Lion King,Lyceum Theatre,Musical,02-06-2024,35,4.3,95,100
+EVT-1081,Wicked,Apollo Victoria Theatre,Musical,2024-02-27,£75,4.4,54,149
+EVT-1082,Hamilton,Victoria Palace Theatre,Musical,2024-07-16,65 GBP,3.9,38,54
+EVT-1083,Les Miserables,Sondheim Theatre,Musical,08-03-2024,120,4.8,171,74
+EVT-1084,Phantom of the Opera,Her Majestys Theatre,Musical,2024-06-17,55,4.7,253,135
+EVT-1085,Mamma Mia,Novello Theatre,Musical,26/06/2024,£45.00,4.3,55,46
+EVT-1086,Matilda,Cambridge Theatre,Musical,2024-06-05,25 GBP,4.0,180,133
+EVT-1087,The Book of Mormon,Prince of Wales Theatre,Musical,2024-05-23,£35,4.5,18,62
+EVT-1088,Harry Potter,Palace Theatre,Play,11/09/2024,£65.00,4.7,22,68
+EVT-1089,The Mousetrap,St Martins Theatre,Play,11/08/2024,35 GBP,3.6,270,149
+EVT-1090,The Lion King,Lyceum Theatre,Musical,14/05/2024,95,3.8,53,77
+EVT-1091,Wicked,Apollo Victoria Theatre,Musical,25/10/2024,£55.00,4.6,459,124
+EVT-1092,Hamilton,Victoria Palace Theatre,Musical,25-01-2024,£75.00,4.3,13,103
+EVT-1093,Les Miserables,Sondheim Theatre,Musical,06-06-2024,45,4.5,36,110
+EVT-1094,Phantom of the Opera,Her Majestys Theatre,Musical,2024-07-27,£25,4.0,57,182
+EVT-1095,Mamma Mia,Novello Theatre,Musical,2024-02-10,25 GBP,3.7,153,46
+EVT-1096,Matilda,Cambridge Theatre,Musical,05-08-2024,£55.00,4.7,2,114
+EVT-1097,The Book of Mormon,Prince of Wales Theatre,Musical,2024-11-27,£45,4.9,175,199
+EVT-1098,Harry Potter,Palace Theatre,Play,2024-11-12,85,3.7,59,103
+EVT-1099,The Mousetrap,St Martins Theatre,Play,05/08/2024,£55,4.4,186,50
+EVT-1100,The Lion King,Lyceum,Musical,2024-11-23,£95.00,3.7,41,56
+EVT-1101,Wicked,Apollo Victoria Theatre,Musical,2024-07-19,25,3.6,81,179
+EVT-1102,Hamilton,Victoria Palace Theatre,Musical,2024-09-03,£120.00,4.9,85,161
+EVT-1103,Les Miserables,Sondheim Theatre,Musical,12-11-2024,£25,4.4,36,87
+EVT-1104,Phantom of the Opera,Her Majestys Theatre,Musical,22/11/2024,£25.00,4.3,742,104
+EVT-1105,Mamma Mia,Novello Theatre,Musical,2024-06-08,£25,3.6,277,122
+EVT-1106,Matilda,Cambridge Theatre,Musical,2024-01-13,95,4.4,69,114
+EVT-1107,The Book of Mormon,Prince of Wales Theatre,Musical,2024-12-17,35 GBP,3.7,40,156
+EVT-1108,Harry Potter,Palace Theatre,Play,10-10-2024,85,4.7,771,31
+EVT-1109,The Mousetrap,St Martins Theatre,Play,01/08/2024,35,3.8,140,71
+EVT-1110,The Lion King,Lyceum Theatre,Musical,03-05-2024,£75.00,4.6,327,87
+EVT-1111,Wicked,Apollo Victoria Theatre,Musical,20-04-2024,95 GBP,3.9,453,6
+EVT-1112,Hamilton,Victoria Palace,Musical,19-05-2024,£85.00,4.5,243,128
+EVT-1113,Les Miserables,Sondheim Theatre,Musical,02-10-2024,£65,,355,36
+EVT-1114,Phantom of the Opera,Her Majestys Theatre,Musical,2024-09-02,£75,5.0,302,80
+EVT-1115,Mamma Mia,Novello Theatre,Musical,2024-07-17,95,4.6,240,24
+EVT-1116,Matilda,Cambridge Theatre,Musical,2024-06-11,£85.00,4.9,235,36
+EVT-1117,The Book of Mormon,Prince of Wales Theatre,Musical,04/10/2024,75 GBP,,103,121
+EVT-1118,Harry Potter,Palace Theatre,Play,2024-06-21,£85.00,4.6,57,52
+EVT-1119,The Mousetrap,St Martins Theatre,Play,26/01/2024,85 GBP,4.1,87,53
+EVT-1120,The Lion King,Lyceum Theatre,Musical,19/04/2024,25,3.9,87,112
+EVT-1121,Wicked,Apollo Victoria Theatre,Musical,02-06-2024,£85,3.7,132,35
+EVT-1122,Hamilton,Victoria Palace Theatre,Musical,11-04-2024,55,3.7,195,193
+EVT-1123,Les Miserables,Sondheim Theatre,Musical,17/08/2024,£65.00,4.4,123,34
+EVT-1124,Phantom of the Opera,Her Majestys Theatre,Musical,12/12/2024,45 GBP,,21,100
+EVT-1125,Mamma Mia,Novello Theatre,Musical,25/10/2024,£25.00,4.3,412,7
+EVT-1126,Matilda,Cambridge Theatre,Musical,22-05-2024,£65.00,4.9,208,58
+EVT-1127,The Book of Mormon,Prince of Wales Theatre,Musical,2024-10-16,£120.00,4.4,494,13
+EVT-1128,Harry Potter,Palace,Play,16/03/2024,65,4.7,273,115
+EVT-1129,The Mousetrap,St Martins Theatre,Play,2024-11-10,85,4.0,164,44
+EVT-1130,The Lion King,Lyceum Theatre,Musical,08/11/2024,35,4.4,325,3
+EVT-1131,Wicked,Apollo Victoria Theatre,Musical,01/02/2024,£75.00,3.8,4,169
+EVT-1132,Hamilton,Victoria Palace Theatre,Musical,13-07-2024,35 GBP,4.7,1236,28
+EVT-1133,Les Miserables,Sondheim Theatre,Musical,2024-05-12,£25.00,5.0,292,152
+EVT-1134,Phantom of the Opera,Her Majestys,Musical,17/01/2024,£85,3.9,70,189
+EVT-1135,Mamma Mia,Novello,Musical,14/05/2024,£65.00,4.1,26,186
+EVT-1136,Matilda,Cambridge Theatre,Musical,06/11/2024,£65.00,4.4,468,152
+EVT-1137,The Book of Mormon,Prince of Wales Theatre,Musical,20-08-2024,£85,4.7,25,106
+EVT-1138,Harry Potter,Palace Theatre,Play,2024-09-17,£35.00,4.7,198,176
+EVT-1139,The Mousetrap,St Martins Theatre,Play,2024-01-27,120,4.5,33,159
+EVT-1140,The Lion King,Lyceum,Musical,15/08/2024,45 GBP,4.8,122,183
+EVT-1141,Wicked,Apollo Victoria Theatre,Musical,03/09/2024,45,4.7,212,4
+EVT-1142,Hamilton,Victoria Palace Theatre,Musical,08-06-2024,£35,,152,36
+EVT-1143,Les Miserables,Sondheim Theatre,Musical,08/02/2024,£65.00,4.9,169,39
+EVT-1144,Phantom of the Opera,Her Majestys Theatre,Musical,06-01-2024,£35,3.9,34,47
+EVT-1145,Mamma Mia,Novello Theatre,Musical,21-09-2024,£120.00,4.6,34,44
+EVT-1146,Matilda,Cambridge,Musical,10-07-2024,120,4.6,35,99
+EVT-1147,The Book of Mormon,Prince of Wales Theatre,Musical,07/12/2024,35 GBP,4.0,164,103
+EVT-1148,Harry Potter,Palace,Play,16/03/2024,£35,4.3,659,62
+EVT-1149,The Mousetrap,St Martins Theatre,Play,2024-04-20,£65.00,,71,16
+EVT-1150,The Lion King,Lyceum,Musical,2024-06-01,£75.00,,382,13
+EVT-1151,Wicked,Apollo Victoria,Musical,12-04-2024,55,,78,78
+EVT-1152,Hamilton,Victoria Palace Theatre,Musical,2024-07-26,45,4.9,21,38
+EVT-1153,Les Miserables,Sondheim Theatre,Musical,20/11/2024,£85.00,3.8,28,194
+EVT-1154,Phantom of the Opera,Her Majestys Theatre,Musical,15/05/2024,25 GBP,4.1,64,130
+EVT-1155,Mamma Mia,Novello,Musical,2024-02-03,25 GBP,4.1,399,26
+EVT-1156,Matilda,Cambridge,Musical,2024-09-17,£95,4.2,151,198
+EVT-1157,The Book of Mormon,Prince of Wales Theatre,Musical,26/08/2024,£45.00,4.2,24,16
+EVT-1158,Harry Potter,Palace Theatre,Play,16/06/2024,£55,,174,116
+EVT-1159,The Mousetrap,St Martins Theatre,Play,08-01-2024,£35,4.1,735,165
+EVT-1160,The Lion King,Lyceum Theatre,Musical,2024-09-08,£120.00,3.7,21,45
+EVT-1161,Wicked,Apollo Victoria,Musical,08/10/2024,75 GBP,4.3,18,157
+EVT-1162,Hamilton,Victoria Palace,Musical,2024-06-07,£25.00,4.5,322,105
+EVT-1163,Les Miserables,Sondheim,Musical,11/08/2024,£85,4.4,191,159
+EVT-1164,Phantom of the Opera,Her Majestys Theatre,Musical,2024-12-20,120 GBP,3.6,450,131
+EVT-1165,Mamma Mia,Novello,Musical,2024-10-03,75 GBP,4.2,258,11
+EVT-1166,Matilda,Cambridge Theatre,Musical,13/09/2024,£85,4.2,272,118
+EVT-1167,The Book of Mormon,Prince of Wales,Musical,18-12-2024,65,4.0,156,58
+EVT-1168,Harry Potter,Palace Theatre,Play,2024-03-03,£45,3.8,367,48
+EVT-1169,The Mousetrap,St Martins Theatre,Play,2024-08-20,65,4.7,140,49
+EVT-1170,The Lion King,Lyceum Theatre,Musical,26/04/2024,25,4.8,461,5
+EVT-1171,Wicked,Apollo Victoria Theatre,Musical,26-03-2024,85 GBP,4.4,199,142
+EVT-1172,Hamilton,Victoria Palace Theatre,Musical,2024-08-04,25,3.9,710,118
+EVT-1173,Les Miserables,Sondheim Theatre,Musical,2024-09-22,£65.00,4.3,89,129
+EVT-1174,Phantom of the Opera,Her Majestys Theatre,Musical,25/11/2024,85 GBP,4.5,78,167
+EVT-1175,Mamma Mia,Novello Theatre,Musical,15/07/2024,£95,4.2,80,92
+EVT-1176,Matilda,Cambridge Theatre,Musical,08/04/2024,£120.00,3.8,36,120
+EVT-1177,The Book of Mormon,Prince of Wales Theatre,Musical,05/12/2024,65,4.2,399,133
+EVT-1178,Harry Potter,Palace Theatre,Play,2024-02-09,55 GBP,3.6,26,197
+EVT-1179,The Mousetrap,St Martins Theatre,Play,01-05-2024,£65.00,,32,180
+EVT-1180,The Lion King,Lyceum Theatre,Musical,02-11-2024,£35,4.4,58,170
+EVT-1181,Wicked,Apollo Victoria,Musical,2024-04-23,35,4.6,45,118
+EVT-1182,Hamilton,Victoria Palace Theatre,Musical,23/01/2024,95 GBP,4.8,38,33
+EVT-1183,Les Miserables,Sondheim Theatre,Musical,11-10-2024,25,4.4,406,112
+EVT-1184,Phantom of the Opera,Her Majestys Theatre,Musical,2024-04-01,£95.00,4.7,219,104
+EVT-1185,Mamma Mia,Novello Theatre,Musical,2024-09-01,35 GBP,4.7,167,67
+EVT-1186,Matilda,Cambridge Theatre,Musical,2024-04-06,£35.00,4.8,76,108
+EVT-1187,The Book of Mormon,Prince of Wales,Musical,2024-06-07,£25,4.0,100,148
+EVT-1188,Harry Potter,Palace Theatre,Play,01/09/2024,£45,3.8,15,98
+EVT-1189,The Mousetrap,St Martins Theatre,Play,2024-10-02,95 GBP,4.8,146,197
+EVT-1190,The Lion King,Lyceum,Musical,2024-09-12,£65.00,3.9,129,42
+EVT-1191,Wicked,Apollo Victoria Theatre,Musical,2024-02-12,85 GBP,,43,79
+EVT-1192,Hamilton,Victoria Palace Theatre,Musical,04-09-2024,£65,,544,18
+EVT-1193,Les Miserables,Sondheim Theatre,Musical,16/04/2024,35 GBP,4.9,151,135
+EVT-1194,Phantom of the Opera,Her Majestys Theatre,Musical,2024-02-17,55 GBP,4.3,26,107
+EVT-1195,Mamma Mia,Novello Theatre,Musical,24-07-2024,£85.00,4.9,110,117
+EVT-1196,Matilda,Cambridge Theatre,Musical,24/12/2024,85 GBP,3.5,203,20
+EVT-1197,The Book of Mormon,Prince of Wales Theatre,Musical,09/10/2024,£75,4.0,472,151
+EVT-1198,Harry Potter,Palace Theatre,Play,04-05-2024,25 GBP,4.1,220,145
+EVT-1199,The Mousetrap,St Martins Theatre,Play,2024-01-23,£45,4.6,397,118
+EVT-1200,The Lion King,Lyceum Theatre,Musical,2024-05-15,£65.00,4.5,59,76
+EVT-1201,Wicked,Apollo Victoria Theatre,Musical,03/02/2024,120 GBP,4.2,118,168
+EVT-1202,Hamilton,Victoria Palace,Musical,14-08-2024,25,4.4,64,35
+EVT-1203,Les Miserables,Sondheim Theatre,Musical,03/04/2024,£95.00,4.0,192,12
+EVT-1204,Phantom of the Opera,Her Majestys,Musical,2024-12-05,£25,3.9,179,66
+EVT-1205,Mamma Mia,Novello Theatre,Musical,03/10/2024,£75,,95,101
+EVT-1206,Matilda,Cambridge,Musical,2024-07-20,25,4.9,38,30
+EVT-1207,The Book of Mormon,Prince of Wales Theatre,Musical,2024-09-23,120,4.5,317,143
+EVT-1208,Harry Potter,Palace Theatre,Play,22-08-2024,£85,4.3,369,148
+EVT-1209,The Mousetrap,St Martins Theatre,Play,2024-02-08,55 GBP,4.7,304,141
+EVT-1210,The Lion King,Lyceum Theatre,Musical,13-02-2024,£55.00,4.9,161,74
+EVT-1211,Wicked,Apollo Victoria Theatre,Musical,2024-07-26,£45,4.9,137,85
+EVT-1212,Hamilton,Victoria Palace Theatre,Musical,2024-12-15,£65,4.4,224,157
+EVT-1213,Les Miserables,Sondheim,Musical,14-04-2024,75,3.8,237,19
+EVT-1214,Phantom of the Opera,Her Majestys,Musical,2024-09-02,£35,4.9,133,109
+EVT-1215,Mamma Mia,Novello Theatre,Musical,03/04/2024,75 GBP,4.5,25,148
+EVT-1216,Matilda,Cambridge Theatre,Musical,13/04/2024,£35,4.1,74,77
+EVT-1217,The Book of Mormon,Prince of Wales,Musical,06/12/2024,55 GBP,,184,150
+EVT-1218,Harry Potter,Palace Theatre,Play,19-05-2024,45,4.2,280,158
+EVT-1219,The Mousetrap,St Martins Theatre,Play,19/07/2024,95,,305,114
+EVT-1220,The Lion King,Lyceum Theatre,Musical,04/04/2024,£85,4.4,73,51
+EVT-1221,Wicked,Apollo Victoria,Musical,2024-07-18,£55,4.2,43,6
+EVT-1222,Hamilton,Victoria Palace Theatre,Musical,22-05-2024,75 GBP,3.7,108,78
+EVT-1223,Les Miserables,Sondheim Theatre,Musical,24-10-2024,65 GBP,3.5,55,180
+EVT-1224,Phantom of the Opera,Her Majestys,Musical,17/04/2024,£35.00,4.2,372,182
+EVT-1225,Mamma Mia,Novello Theatre,Musical,2024-04-02,65 GBP,4.2,94,179
+EVT-1226,Matilda,Cambridge,Musical,13/10/2024,75 GBP,4.5,572,129
+EVT-1227,The Book of Mormon,Prince of Wales Theatre,Musical,2024-10-08,25 GBP,4.5,450,199
+EVT-1228,Harry Potter,Palace Theatre,Play,23/12/2024,25,4.6,143,100
+EVT-1229,The Mousetrap,St Martins Theatre,Play,11/07/2024,£95.00,3.7,7,147
+EVT-1230,The Lion King,Lyceum Theatre,Musical,2024-04-11,£65,4.7,87,185
+EVT-1231,Wicked,Apollo Victoria Theatre,Musical,2024-06-08,£65.00,,17,80
+EVT-1232,Hamilton,Victoria Palace Theatre,Musical,02/09/2024,£95,,58,67
+EVT-1233,Les Miserables,Sondheim,Musical,23/10/2024,£120.00,4.7,69,1
+EVT-1234,Phantom of the Opera,Her Majestys,Musical,02/12/2024,£75.00,4.9,50,152
+EVT-1235,Mamma Mia,Novello Theatre,Musical,2024-12-26,95,3.9,25,31
+EVT-1236,Matilda,Cambridge Theatre,Musical,21/08/2024,45 GBP,4.8,374,174
+EVT-1237,The Book of Mormon,Prince of Wales Theatre,Musical,08/05/2024,£35.00,3.8,11,85
+EVT-1238,Harry Potter,Palace Theatre,Play,13/06/2024,75,4.6,340,94
+EVT-1239,The Mousetrap,St Martins Theatre,Play,11/06/2024,45,4.4,22,22
+EVT-1240,The Lion King,Lyceum Theatre,Musical,05-09-2024,£85,3.5,56,4
+EVT-1241,Wicked,Apollo Victoria Theatre,Musical,02-10-2024,£45.00,4.6,191,154
+EVT-1242,Hamilton,Victoria Palace Theatre,Musical,20/09/2024,£35.00,4.8,357,13
+EVT-1243,Les Miserables,Sondheim Theatre,Musical,20/09/2024,120 GBP,4.0,418,100
+EVT-1244,Phantom of the Opera,Her Majestys Theatre,Musical,20/04/2024,55,3.7,217,53
+EVT-1245,Mamma Mia,Novello Theatre,Musical,06/10/2024,95,4.1,102,70
+EVT-1246,Matilda,Cambridge,Musical,2024-03-24,£55.00,4.6,10,23
+EVT-1247,The Book of Mormon,Prince of Wales Theatre,Musical,2024-03-19,35 GBP,,12,108
+EVT-1248,Harry Potter,Palace Theatre,Play,19-04-2024,£75.00,4.0,113,145
+EVT-1249,The Mousetrap,St Martins Theatre,Play,27-12-2024,£55.00,3.9,38,197
+EVT-1250,The Lion King,Lyceum Theatre,Musical,15-11-2024,£55,4.1,169,143
+EVT-1251,Wicked,Apollo Victoria Theatre,Musical,18/10/2024,£65.00,4.4,176,197
+EVT-1252,Hamilton,Victoria Palace,Musical,21/03/2024,25,3.8,94,63
+EVT-1253,Les Miserables,Sondheim Theatre,Musical,10/05/2024,£65,4.4,10,38
+EVT-1254,Phantom of the Opera,Her Majestys,Musical,25/08/2024,35,,51,107
+EVT-1255,Mamma Mia,Novello,Musical,21/04/2024,120,,66,134
+EVT-1256,Matilda,Cambridge Theatre,Musical,2024-08-10,45,4.2,299,43
+EVT-1257,The Book of Mormon,Prince of Wales Theatre,Musical,18-04-2024,£120.00,4.3,105,6
+EVT-1258,Harry Potter,Palace Theatre,Play,24-02-2024,75,4.8,99,153
+EVT-1259,The Mousetrap,St Martins Theatre,Play,2024-09-05,£95,4.5,44,48
+EVT-1260,The Lion King,Lyceum Theatre,Musical,12/05/2024,45,3.7,51,70
+EVT-1261,Wicked,Apollo Victoria,Musical,24/01/2024,75,4.6,14,85
+EVT-1262,Hamilton,Victoria Palace Theatre,Musical,2024-06-14,£25.00,3.7,582,111
+EVT-1263,Les Miserables,Sondheim Theatre,Musical,2024-02-16,120 GBP,4.3,12,167
+EVT-1264,Phantom of the Opera,Her Majestys,Musical,03-10-2024,£75,3.8,59,19
+EVT-1265,Mamma Mia,Novello Theatre,Musical,2024-08-08,55 GBP,4.8,54,167
+EVT-1266,Matilda,Cambridge Theatre,Musical,2024-09-24,25,4.3,137,5
+EVT-1267,The Book of Mormon,Prince of Wales Theatre,Musical,27-09-2024,£85,4.9,45,73
+EVT-1268,Harry Potter,Palace Theatre,Play,05/04/2024,£95,4.1,493,103
+EVT-1269,The Mousetrap,St Martins Theatre,Play,2024-12-02,35 GBP,4.9,64,39
+EVT-1270,The Lion King,Lyceum Theatre,Musical,08/07/2024,£75.00,3.7,116,197
+EVT-1271,Wicked,Apollo Victoria Theatre,Musical,11/12/2024,75,4.1,828,20
+EVT-1272,Hamilton,Victoria Palace Theatre,Musical,2024-10-27,£35,,164,96
+EVT-1273,Les Miserables,Sondheim Theatre,Musical,2024-10-05,£55.00,3.9,500,133
+EVT-1274,Phantom of the Opera,Her Majestys Theatre,Musical,02/11/2024,£45,4.0,136,130
+EVT-1275,Mamma Mia,Novello Theatre,Musical,2024-01-21,£65,4.6,42,74
+EVT-1276,Matilda,Cambridge Theatre,Musical,2024-01-05,120,3.9,6,124
+EVT-1277,The Book of Mormon,Prince of Wales,Musical,24-08-2024,35 GBP,4.8,51,199
+EVT-1278,Harry Potter,Palace Theatre,Play,04-03-2024,85,4.0,14,56
+EVT-1279,The Mousetrap,St Martins Theatre,Play,2024-04-14,£65.00,4.7,12,114
+EVT-1280,The Lion King,Lyceum Theatre,Musical,23-11-2024,25 GBP,4.1,51,71
+EVT-1281,Wicked,Apollo Victoria,Musical,2024-11-20,45,3.5,677,149
+EVT-1282,Hamilton,Victoria Palace Theatre,Musical,2024-03-03,120,3.5,658,62
+EVT-1283,Les Miserables,Sondheim Theatre,Musical,19-09-2024,120,4.6,155,167
+EVT-1284,Phantom of the Opera,Her Majestys Theatre,Musical,24/01/2024,25 GBP,3.6,51,77
+EVT-1285,Mamma Mia,Novello Theatre,Musical,08-04-2024,£120,4.0,902,182
+EVT-1286,Matilda,Cambridge Theatre,Musical,2024-12-03,£25,4.4,215,47
+EVT-1287,The Book of Mormon,Prince of Wales Theatre,Musical,01-12-2024,£55.00,3.5,405,64
+EVT-1288,Harry Potter,Palace Theatre,Play,12-08-2024,£95.00,3.7,83,51
+EVT-1289,The Mousetrap,St Martins Theatre,Play,06/03/2024,£75,3.9,143,27
+EVT-1290,The Lion King,Lyceum Theatre,Musical,22/03/2024,55 GBP,4.2,825,71
+EVT-1291,Wicked,Apollo Victoria,Musical,2024-06-25,85 GBP,,185,26
+EVT-1292,Hamilton,Victoria Palace Theatre,Musical,2024-01-25,95,3.8,188,83
+EVT-1293,Les Miserables,Sondheim,Musical,17/06/2024,£95.00,3.6,22,89
+EVT-1294,Phantom of the Opera,Her Majestys Theatre,Musical,10/01/2024,£85.00,4.1,18,40
+EVT-1295,Mamma Mia,Novello Theatre,Musical,27/03/2024,£25,4.2,242,146
+EVT-1296,Matilda,Cambridge Theatre,Musical,08-12-2024,£25,4.4,74,44
+EVT-1297,The Book of Mormon,Prince of Wales Theatre,Musical,2024-05-08,£85,,252,174
+EVT-1298,Harry Potter,Palace Theatre,Play,18-04-2024,£85.00,4.7,217,146
+EVT-1299,The Mousetrap,St Martins,Play,12/01/2024,£95,4.9,220,104
+EVT-1300,The Lion King,Lyceum Theatre,Musical,14-10-2024,35,4.4,413,83
+EVT-1301,Wicked,Apollo Victoria Theatre,Musical,06/02/2024,75,4.7,237,11
+EVT-1302,Hamilton,Victoria Palace Theatre,Musical,13/07/2024,45,4.7,48,152
+EVT-1303,Les Miserables,Sondheim Theatre,Musical,21/06/2024,£85,4.5,64,180
+EVT-1304,Phantom of the Opera,Her Majestys Theatre,Musical,2024-12-12,75 GBP,4.8,496,62
+EVT-1305,Mamma Mia,Novello Theatre,Musical,27-10-2024,£85,4.5,93,183
+EVT-1306,Matilda,Cambridge Theatre,Musical,01/08/2024,65,3.5,207,162
+EVT-1307,The Book of Mormon,Prince of Wales Theatre,Musical,2024-05-08,£25.00,5.0,121,131
+EVT-1308,Harry Potter,Palace Theatre,Play,2024-05-24,£25.00,3.7,20,173
+EVT-1309,The Mousetrap,St Martins,Play,19-10-2024,75,4.2,68,121
+EVT-1310,The Lion King,Lyceum Theatre,Musical,23/03/2024,65 GBP,4.3,18,58
+EVT-1311,Wicked,Apollo Victoria Theatre,Musical,04/06/2024,£55.00,4.3,36,52
+EVT-1312,Hamilton,Victoria Palace Theatre,Musical,02-10-2024,85,3.6,83,20
+EVT-1313,Les Miserables,Sondheim Theatre,Musical,24-01-2024,£85,4.7,46,16
+EVT-1314,Phantom of the Opera,Her Majestys Theatre,Musical,2024-08-22,£45,3.8,100,27
+EVT-1315,Mamma Mia,Novello Theatre,Musical,22/04/2024,£65.00,4.9,256,172
+EVT-1316,Matilda,Cambridge,Musical,2024-11-07,£75.00,3.9,419,11
+EVT-1317,The Book of Mormon,Prince of Wales Theatre,Musical,26-03-2024,£75.00,4.8,177,101
+EVT-1318,Harry Potter,Palace Theatre,Play,11-11-2024,25 GBP,4.6,449,81
+EVT-1319,The Mousetrap,St Martins Theatre,Play,07-04-2024,45,3.7,384,80
+EVT-1320,The Lion King,Lyceum Theatre,Musical,19/08/2024,£25.00,3.5,711,188
+EVT-1321,Wicked,Apollo Victoria Theatre,Musical,2024-06-22,£85,3.7,71,193
+EVT-1322,Hamilton,Victoria Palace Theatre,Musical,25-08-2024,£120,3.8,1046,70
+EVT-1323,Les Miserables,Sondheim Theatre,Musical,25/04/2024,85,,1,135
+EVT-1324,Phantom of the Opera,Her Majestys Theatre,Musical,04/01/2024,£65,4.1,256,127
+EVT-1325,Mamma Mia,Novello Theatre,Musical,11-06-2024,55 GBP,4.7,590,33
+EVT-1326,Matilda,Cambridge,Musical,2024-02-08,45,3.9,130,65
+EVT-1327,The Book of Mormon,Prince of Wales Theatre,Musical,15/08/2024,35 GBP,4.1,69,119
+EVT-1328,Harry Potter,Palace Theatre,Play,2024-07-21,85,3.8,6,146
+EVT-1329,The Mousetrap,St Martins Theatre,Play,22/09/2024,65,4.8,121,199
+EVT-1330,The Lion King,Lyceum Theatre,Musical,2024-02-14,£75,4.3,146,58
+EVT-1331,Wicked,Apollo Victoria Theatre,Musical,2024-12-23,£85,4.7,255,104
+EVT-1332,Hamilton,Victoria Palace Theatre,Musical,26/01/2024,25,4.4,452,87
+EVT-1333,Les Miserables,Sondheim Theatre,Musical,05/06/2024,£35,4.9,350,106
+EVT-1334,Phantom of the Opera,Her Majestys Theatre,Musical,12-02-2024,£45.00,4.9,109,197
+EVT-1335,Mamma Mia,Novello Theatre,Musical,17-05-2024,£95,4.1,200,119
+EVT-1336,Matilda,Cambridge Theatre,Musical,21-07-2024,85 GBP,4.9,286,16
+EVT-1337,The Book of Mormon,Prince of Wales Theatre,Musical,21/09/2024,55,5.0,22,47
+EVT-1338,Harry Potter,Palace,Play,15/03/2024,£85,4.7,0,198
+EVT-1339,The Mousetrap,St Martins Theatre,Play,2024-05-13,£120.00,4.1,407,53
+EVT-1340,The Lion King,Lyceum Theatre,Musical,13/04/2024,95 GBP,,100,7
+EVT-1341,Wicked,Apollo Victoria Theatre,Musical,2024-03-06,£85,4.6,44,99
+EVT-1342,Hamilton,Victoria Palace,Musical,13-03-2024,£65,4.3,62,52
+EVT-1343,Les Miserables,Sondheim,Musical,2024-06-17,65 GBP,4.2,103,16
+EVT-1344,Phantom of the Opera,Her Majestys Theatre,Musical,25/11/2024,£75,4.5,74,155
+EVT-1345,Mamma Mia,Novello Theatre,Musical,2024-12-27,£25,,96,161
+EVT-1346,Matilda,Cambridge Theatre,Musical,25-05-2024,65 GBP,4.0,92,15
+EVT-1347,The Book of Mormon,Prince of Wales Theatre,Musical,04/07/2024,£65,,457,199
+EVT-1348,Harry Potter,Palace Theatre,Play,02-09-2024,75,3.6,222,3
+EVT-1349,The Mousetrap,St Martins Theatre,Play,24-05-2024,£95.00,4.9,15,16
+EVT-1350,The Lion King,Lyceum Theatre,Musical,25/10/2024,85 GBP,3.7,333,103
+EVT-1351,Wicked,Apollo Victoria Theatre,Musical,11-12-2024,55,4.9,68,187
+EVT-1352,Hamilton,Victoria Palace,Musical,14-09-2024,120,3.5,199,53
+EVT-1353,Les Miserables,Sondheim Theatre,Musical,2024-11-02,25 GBP,4.5,15,37
+EVT-1354,Phantom of the Opera,Her Majestys Theatre,Musical,2024-10-14,75 GBP,,36,92
+EVT-1355,Mamma Mia,Novello Theatre,Musical,12/11/2024,£95,4.7,384,155
+EVT-1356,Matilda,Cambridge Theatre,Musical,16-12-2024,£75.00,4.3,49,100
+EVT-1357,The Book of Mormon,Prince of Wales Theatre,Musical,23-07-2024,120 GBP,,2,107
+EVT-1358,Harry Potter,Palace Theatre,Play,17-02-2024,£45.00,5.0,283,140
+EVT-1359,The Mousetrap,St Martins Theatre,Play,11-01-2024,95 GBP,4.3,295,85
+EVT-1360,The Lion King,Lyceum Theatre,Musical,2024-04-05,£120.00,4.7,9,169
+EVT-1361,Wicked,Apollo Victoria,Musical,16-08-2024,95 GBP,3.5,131,140
+EVT-1362,Hamilton,Victoria Palace Theatre,Musical,2024-08-23,£55.00,3.6,286,66
+EVT-1363,Les Miserables,Sondheim Theatre,Musical,03/03/2024,£55,4.0,309,115
+EVT-1364,Phantom of the Opera,Her Majestys Theatre,Musical,04-02-2024,£55.00,4.8,732,86
+EVT-1365,Mamma Mia,Novello Theatre,Musical,01/10/2024,£120.00,3.9,600,196
+EVT-1366,Matilda,Cambridge Theatre,Musical,12/03/2024,95,4.0,449,70
+EVT-1367,The Book of Mormon,Prince of Wales Theatre,Musical,23/04/2024,£95.00,3.8,178,40
+EVT-1368,Harry Potter,Palace,Play,14-12-2024,£45,,565,164
+EVT-1369,The Mousetrap,St Martins Theatre,Play,27-08-2024,25,4.5,294,3
+EVT-1370,The Lion King,Lyceum,Musical,23/01/2024,45 GBP,4.9,99,180
+EVT-1371,Wicked,Apollo Victoria Theatre,Musical,22/09/2024,£120.00,3.8,45,84
+EVT-1372,Hamilton,Victoria Palace Theatre,Musical,15-06-2024,55,4.6,204,168
+EVT-1373,Les Miserables,Sondheim Theatre,Musical,18-10-2024,£65.00,3.9,63,184
+EVT-1374,Phantom of the Opera,Her Majestys Theatre,Musical,22-08-2024,£75,4.5,16,30
+EVT-1375,Mamma Mia,Novello Theatre,Musical,2024-09-17,35,,61,67
+EVT-1376,Matilda,Cambridge Theatre,Musical,21/11/2024,55,4.6,37,80
+EVT-1377,The Book of Mormon,Prince of Wales Theatre,Musical,2024-08-15,120,4.9,237,166
+EVT-1378,Harry Potter,Palace Theatre,Play,2024-11-09,£120.00,4.0,768,2
+EVT-1379,The Mousetrap,St Martins Theatre,Play,16/12/2024,25,4.2,95,14
+EVT-1380,The Lion King,Lyceum Theatre,Musical,2024-01-19,£55,4.7,191,161
+EVT-1381,Wicked,Apollo Victoria Theatre,Musical,06-03-2024,£85,3.6,140,26
+EVT-1382,Hamilton,Victoria Palace Theatre,Musical,19/03/2024,£75,4.8,34,195
+EVT-1383,Les Miserables,Sondheim Theatre,Musical,2024-03-25,85 GBP,4.4,169,15
+EVT-1384,Phantom of the Opera,Her Majestys Theatre,Musical,20-02-2024,85,,159,125
+EVT-1385,Mamma Mia,Novello Theatre,Musical,12/11/2024,65,4.6,103,117
+EVT-1386,Matilda,Cambridge Theatre,Musical,16/02/2024,95,3.6,45,166
+EVT-1387,The Book of Mormon,Prince of Wales Theatre,Musical,22/04/2024,£55.00,4.7,307,147
+EVT-1388,Harry Potter,Palace Theatre,Play,09-10-2024,95 GBP,,146,16
+EVT-1389,The Mousetrap,St Martins Theatre,Play,2024-05-09,35 GBP,4.1,85,70
+EVT-1390,The Lion King,Lyceum Theatre,Musical,2024-09-03,45 GBP,4.5,691,170
+EVT-1391,Wicked,Apollo Victoria Theatre,Musical,20-06-2024,85,4.4,195,110
+EVT-1392,Hamilton,Victoria Palace Theatre,Musical,22/02/2024,35 GBP,4.5,245,47
+EVT-1393,Les Miserables,Sondheim Theatre,Musical,27-04-2024,£75.00,4.9,22,9
+EVT-1394,Phantom of the Opera,Her Majestys Theatre,Musical,19-06-2024,65,4.4,241,24
+EVT-1395,Mamma Mia,Novello Theatre,Musical,07/04/2024,£25.00,4.9,101,45
+EVT-1396,Matilda,Cambridge,Musical,2024-01-10,£75,3.6,275,126
+EVT-1397,The Book of Mormon,Prince of Wales Theatre,Musical,27-04-2024,£120,,178,16
+EVT-1398,Harry Potter,Palace Theatre,Play,2024-02-20,£120.00,4.7,10,179
+EVT-1399,The Mousetrap,St Martins Theatre,Play,2024-05-11,£25.00,,122,194
+EVT-1400,The Lion King,Lyceum Theatre,Musical,2024-07-10,25,4.2,66,173
+EVT-1401,Wicked,Apollo Victoria Theatre,Musical,2024-01-23,45 GBP,3.6,92,72
+EVT-1402,Hamilton,Victoria Palace Theatre,Musical,17/07/2024,75,4.8,7,186
+EVT-1403,Les Miserables,Sondheim Theatre,Musical,11/10/2024,65 GBP,4.2,153,106
+EVT-1404,Phantom of the Opera,Her Majestys Theatre,Musical,2024-02-22,65,3.8,178,134
+EVT-1405,Mamma Mia,Novello Theatre,Musical,23-01-2024,£75,,105,101
+EVT-1406,Matilda,Cambridge Theatre,Musical,17/05/2024,£75.00,4.8,336,83
+EVT-1407,The Book of Mormon,Prince of Wales Theatre,Musical,04/01/2024,45,4.3,58,60
+EVT-1408,Harry Potter,Palace Theatre,Play,14/07/2024,£55,4.0,87,105
+EVT-1409,The Mousetrap,St Martins Theatre,Play,21/01/2024,£85,,353,38
+EVT-1410,The Lion King,Lyceum Theatre,Musical,2024-05-10,£75.00,4.2,107,126
+EVT-1411,Wicked,Apollo Victoria Theatre,Musical,23/05/2024,£75.00,3.8,25,144
+EVT-1412,Hamilton,Victoria Palace Theatre,Musical,05/02/2024,£85,3.7,17,125
+EVT-1413,Les Miserables,Sondheim,Musical,2024-10-15,45 GBP,4.3,187,166
+EVT-1414,Phantom of the Opera,Her Majestys Theatre,Musical,2024-03-22,85,4.4,162,174
+EVT-1415,Mamma Mia,Novello Theatre,Musical,03/03/2024,25 GBP,3.8,138,140
+EVT-1416,Matilda,Cambridge,Musical,2024-01-21,£75.00,3.7,235,70
+EVT-1417,The Book of Mormon,Prince of Wales Theatre,Musical,07/03/2024,65 GBP,4.7,189,170
+EVT-1418,Harry Potter,Palace Theatre,Play,15/03/2024,120,4.6,426,53
+EVT-1419,The Mousetrap,St Martins Theatre,Play,22/09/2024,£120,4.0,313,156
+EVT-1420,The Lion King,Lyceum Theatre,Musical,2024-09-13,45,,105,56
+EVT-1421,Wicked,Apollo Victoria Theatre,Musical,08-02-2024,95 GBP,4.3,688,115
+EVT-1422,Hamilton,Victoria Palace Theatre,Musical,02/02/2024,£120.00,3.8,571,66
+EVT-1423,Les Miserables,Sondheim Theatre,Musical,2024-08-27,45,4.1,9,106
+EVT-1424,Phantom of the Opera,Her Majestys Theatre,Musical,02/09/2024,35 GBP,3.6,290,57
+EVT-1425,Mamma Mia,Novello Theatre,Musical,26/07/2024,£65,,46,43
+EVT-1426,Matilda,Cambridge Theatre,Musical,06/12/2024,£85,4.6,181,63
+EVT-1427,The Book of Mormon,Prince of Wales Theatre,Musical,22/05/2024,55 GBP,4.1,249,15
+EVT-1428,Harry Potter,Palace Theatre,Play,08-09-2024,£95,4.8,257,138
+EVT-1429,The Mousetrap,St Martins Theatre,Play,2024-02-12,25 GBP,4.9,112,61
+EVT-1430,The Lion King,Lyceum Theatre,Musical,06-03-2024,£75.00,4.3,349,148
+EVT-1431,Wicked,Apollo Victoria Theatre,Musical,2024-10-07,55,4.2,818,83
+EVT-1432,Hamilton,Victoria Palace,Musical,08/12/2024,£65,3.6,422,162
+EVT-1433,Les Miserables,Sondheim Theatre,Musical,2024-02-16,£65,4.8,78,156
+EVT-1434,Phantom of the Opera,Her Majestys Theatre,Musical,18/06/2024,£85,4.4,13,175
+EVT-1435,Mamma Mia,Novello,Musical,10-11-2024,£55,4.4,72,12
+EVT-1436,Matilda,Cambridge Theatre,Musical,21-11-2024,25,4.0,212,34
+EVT-1437,The Book of Mormon,Prince of Wales Theatre,Musical,18-08-2024,75 GBP,3.7,143,185
+EVT-1438,Harry Potter,Palace Theatre,Play,10/05/2024,45,,203,18
+EVT-1439,The Mousetrap,St Martins Theatre,Play,25/11/2024,35 GBP,4.9,529,182
+EVT-1440,The Lion King,Lyceum Theatre,Musical,19-05-2024,65,4.8,123,165
+EVT-1441,Wicked,Apollo Victoria Theatre,Musical,18-11-2024,120 GBP,3.7,518,171
+EVT-1442,Hamilton,Victoria Palace Theatre,Musical,25/11/2024,65,3.7,202,3
+EVT-1443,Les Miserables,Sondheim Theatre,Musical,2024-06-18,25,3.8,3,111
+EVT-1444,Phantom of the Opera,Her Majestys Theatre,Musical,15-11-2024,25,4.9,153,183
+EVT-1445,Mamma Mia,Novello Theatre,Musical,02/06/2024,£35.00,4.4,87,149
+EVT-1446,Matilda,Cambridge,Musical,26/08/2024,£55,4.8,428,61
+EVT-1447,The Book of Mormon,Prince of Wales Theatre,Musical,15/11/2024,£85,4.7,431,72
+EVT-1448,Harry Potter,Palace Theatre,Play,17/10/2024,45,4.2,375,109
+EVT-1449,The Mousetrap,St Martins Theatre,Play,23-05-2024,£55,4.8,73,10
+EVT-1450,The Lion King,Lyceum Theatre,Musical,26-12-2024,35 GBP,3.9,21,51
+EVT-1451,Wicked,Apollo Victoria Theatre,Musical,25-05-2024,£65,3.9,320,109
+EVT-1452,Hamilton,Victoria Palace Theatre,Musical,2024-08-10,£95.00,4.5,12,100
+EVT-1453,Les Miserables,Sondheim Theatre,Musical,06-02-2024,£75,3.6,132,118
+EVT-1454,Phantom of the Opera,Her Majestys Theatre,Musical,2024-10-08,£65,3.5,38,86
+EVT-1455,Mamma Mia,Novello Theatre,Musical,25-10-2024,£25.00,4.0,42,88
+EVT-1456,Matilda,Cambridge,Musical,15/10/2024,35,4.3,289,39
+EVT-1457,The Book of Mormon,Prince of Wales Theatre,Musical,18-05-2024,55 GBP,4.3,232,187
+EVT-1458,Harry Potter,Palace Theatre,Play,16-02-2024,£85.00,4.6,26,140
+EVT-1459,The Mousetrap,St Martins Theatre,Play,19/06/2024,£25.00,4.8,103,38
+EVT-1460,The Lion King,Lyceum,Musical,06/11/2024,£95.00,3.7,385,130
+EVT-1461,Wicked,Apollo Victoria Theatre,Musical,2024-06-08,75 GBP,4.7,58,137
+EVT-1462,Hamilton,Victoria Palace Theatre,Musical,17-12-2024,£45,4.0,893,126
+EVT-1463,Les Miserables,Sondheim Theatre,Musical,2024-05-26,120,4.6,195,169
+EVT-1464,Phantom of the Opera,Her Majestys Theatre,Musical,22/01/2024,£35.00,3.8,69,71
+EVT-1465,Mamma Mia,Novello Theatre,Musical,14/07/2024,35,4.7,178,155
+EVT-1466,Matilda,Cambridge Theatre,Musical,22-02-2024,£120.00,5.0,293,93
+EVT-1467,The Book of Mormon,Prince of Wales,Musical,21-05-2024,£35.00,3.8,221,179
+EVT-1468,Harry Potter,Palace Theatre,Play,2024-01-25,65,3.7,5,97
+EVT-1469,The Mousetrap,St Martins Theatre,Play,01-12-2024,£120,3.8,511,11
+EVT-1470,The Lion King,Lyceum Theatre,Musical,2024-03-11,25,3.8,162,84
+EVT-1471,Wicked,Apollo Victoria Theatre,Musical,2024-06-18,95,4.1,18,176
+EVT-1472,Hamilton,Victoria Palace Theatre,Musical,17-08-2024,45,3.6,202,16
+EVT-1473,Les Miserables,Sondheim Theatre,Musical,2024-12-02,75,4.3,86,176
+EVT-1474,Phantom of the Opera,Her Majestys Theatre,Musical,26/04/2024,55 GBP,4.4,923,185
+EVT-1475,Mamma Mia,Novello,Musical,01-12-2024,45 GBP,4.3,837,113
+EVT-1476,Matilda,Cambridge Theatre,Musical,15-09-2024,55 GBP,3.7,688,24
+EVT-1477,The Book of Mormon,Prince of Wales Theatre,Musical,2024-08-22,35,4.6,172,66
+EVT-1478,Harry Potter,Palace,Play,27-10-2024,£95.00,,47,180
+EVT-1479,The Mousetrap,St Martins Theatre,Play,20-02-2024,35,3.9,22,88
+EVT-1480,The Lion King,Lyceum Theatre,Musical,21-10-2024,35 GBP,3.7,265,115
+EVT-1481,Wicked,Apollo Victoria,Musical,26-10-2024,£75.00,4.4,175,121
+EVT-1482,Hamilton,Victoria Palace Theatre,Musical,16/11/2024,65 GBP,,174,148
+EVT-1483,Les Miserables,Sondheim Theatre,Musical,08-03-2024,45 GBP,3.5,350,60
+EVT-1484,Phantom of the Opera,Her Majestys Theatre,Musical,23/05/2024,65 GBP,4.4,51,58
+EVT-1485,Mamma Mia,Novello,Musical,12-11-2024,£35.00,4.4,70,188
+EVT-1486,Matilda,Cambridge Theatre,Musical,2024-09-07,£75,4.0,10,51
+EVT-1487,The Book of Mormon,Prince of Wales Theatre,Musical,22/07/2024,£120,3.9,172,181
+EVT-1488,Harry Potter,Palace Theatre,Play,06/06/2024,65,3.7,10,89
+EVT-1489,The Mousetrap,St Martins Theatre,Play,03/06/2024,25 GBP,4.7,347,26
+EVT-1490,The Lion King,Lyceum,Musical,03/08/2024,25,3.6,109,161
+EVT-1491,Wicked,Apollo Victoria Theatre,Musical,2024-06-27,65 GBP,4.3,250,12
+EVT-1492,Hamilton,Victoria Palace,Musical,11-03-2024,£85,4.5,52,162
+EVT-1493,Les Miserables,Sondheim Theatre,Musical,07/01/2024,£95,4.0,106,57
+EVT-1494,Phantom of the Opera,Her Majestys Theatre,Musical,08-04-2024,£65,3.6,108,27
+EVT-1495,Mamma Mia,Novello Theatre,Musical,08-06-2024,35,4.9,49,7
+EVT-1496,Matilda,Cambridge Theatre,Musical,10-07-2024,£85,3.6,75,113
+EVT-1497,The Book of Mormon,Prince of Wales Theatre,Musical,02/07/2024,£65.00,4.7,155,121
+EVT-1498,Harry Potter,Palace Theatre,Play,10-06-2024,£55.00,4.3,73,5
+EVT-1499,The Mousetrap,St Martins,Play,10-03-2024,95,4.9,100,40
+EVT-1500,The Lion King,Lyceum Theatre,Musical,2024-08-06,£45.00,4.1,193,2
+EVT-1501,Wicked,Apollo Victoria,Musical,18-01-2024,£120,3.8,194,174
+EVT-1502,Hamilton,Victoria Palace Theatre,Musical,02-09-2024,65,4.6,456,57
+EVT-1503,Les Miserables,Sondheim Theatre,Musical,14/09/2024,85,3.6,53,84
+EVT-1504,Phantom of the Opera,Her Majestys Theatre,Musical,23/07/2024,65 GBP,3.9,7,53
+EVT-1505,Mamma Mia,Novello Theatre,Musical,2024-03-21,25,4.7,75,47
+EVT-1506,Matilda,Cambridge Theatre,Musical,2024-02-26,55,3.9,469,110
+EVT-1507,The Book of Mormon,Prince of Wales Theatre,Musical,12-08-2024,85 GBP,3.8,76,35
+EVT-1508,Harry Potter,Palace Theatre,Play,16/10/2024,£65,,196,100
+EVT-1509,The Mousetrap,St Martins,Play,2024-10-07,£85,4.2,81,174
+EVT-1510,The Lion King,Lyceum Theatre,Musical,21/10/2024,55,3.7,32,69
+EVT-1511,Wicked,Apollo Victoria Theatre,Musical,2024-02-05,55 GBP,4.0,324,170
+EVT-1512,Hamilton,Victoria Palace Theatre,Musical,2024-04-20,£75.00,3.7,208,115
+EVT-1513,Les Miserables,Sondheim Theatre,Musical,18/04/2024,£120,4.6,89,185
+EVT-1514,Phantom of the Opera,Her Majestys Theatre,Musical,2024-10-09,£55.00,5.0,315,127
+EVT-1515,Mamma Mia,Novello Theatre,Musical,21/03/2024,£45.00,4.2,192,16
+EVT-1516,Matilda,Cambridge Theatre,Musical,24-11-2024,£85.00,4.7,3,49
+EVT-1517,The Book of Mormon,Prince of Wales Theatre,Musical,01-12-2024,£25.00,4.7,184,3
+EVT-1518,Harry Potter,Palace Theatre,Play,18-08-2024,45 GBP,4.0,225,112
+EVT-1519,The Mousetrap,St Martins Theatre,Play,22/02/2024,75 GBP,4.7,51,187
+EVT-1520,The Lion King,Lyceum Theatre,Musical,09/08/2024,£95.00,4.5,47,184
+EVT-1521,Wicked,Apollo Victoria Theatre,Musical,09-11-2024,55 GBP,4.4,105,72
+EVT-1522,Hamilton,Victoria Palace,Musical,16/02/2024,120 GBP,4.1,158,151
+EVT-1523,Les Miserables,Sondheim Theatre,Musical,2024-09-14,75,4.4,36,102
+EVT-1524,Phantom of the Opera,Her Majestys,Musical,2024-05-18,£95.00,4.8,32,197
+EVT-1525,Mamma Mia,Novello Theatre,Musical,2024-04-24,£55.00,4.5,583,194
+EVT-1526,Matilda,Cambridge Theatre,Musical,16/11/2024,£85,4.5,180,197
+EVT-1527,The Book of Mormon,Prince of Wales,Musical,14-07-2024,£25.00,4.7,501,97
+EVT-1528,Harry Potter,Palace Theatre,Play,23-04-2024,£65.00,3.7,0,30
+EVT-1529,The Mousetrap,St Martins Theatre,Play,23-06-2024,£45.00,4.7,458,28
+EVT-1530,The Lion King,Lyceum Theatre,Musical,02/06/2024,75,3.9,19,171
+EVT-1531,Wicked,Apollo Victoria Theatre,Musical,15-07-2024,£85,3.6,13,19
+EVT-1532,Hamilton,Victoria Palace Theatre,Musical,21-10-2024,£45.00,4.5,229,28
+EVT-1533,Les Miserables,Sondheim Theatre,Musical,03-12-2024,£45.00,4.4,59,166
+EVT-1534,Phantom of the Opera,Her Majestys,Musical,2024-03-06,55,4.5,291,51
+EVT-1535,Mamma Mia,Novello Theatre,Musical,2024-11-19,£65.00,4.3,66,150
+EVT-1536,Matilda,Cambridge Theatre,Musical,19-07-2024,£120,3.9,203,154
+EVT-1537,The Book of Mormon,Prince of Wales Theatre,Musical,06-03-2024,75 GBP,4.4,456,71
+EVT-1538,Harry Potter,Palace Theatre,Play,07-08-2024,55 GBP,3.8,241,109
+EVT-1539,The Mousetrap,St Martins Theatre,Play,24/05/2024,£45.00,4.7,72,115
+EVT-1540,The Lion King,Lyceum Theatre,Musical,07-01-2024,£75,4.9,57,22
+EVT-1541,Wicked,Apollo Victoria Theatre,Musical,26-09-2024,£35,3.6,36,34
+EVT-1542,Hamilton,Victoria Palace,Musical,2024-04-13,25,4.1,97,46
+EVT-1543,Les Miserables,Sondheim,Musical,2024-04-26,£65,4.9,209,168
+EVT-1544,Phantom of the Opera,Her Majestys Theatre,Musical,06/02/2024,120,3.7,225,3
+EVT-1545,Mamma Mia,Novello Theatre,Musical,26-06-2024,£25,,90,188
+EVT-1546,Matilda,Cambridge Theatre,Musical,19/08/2024,£45,4.5,179,120
+EVT-1547,The Book of Mormon,Prince of Wales Theatre,Musical,15/03/2024,£35,4.4,148,173
+EVT-1548,Harry Potter,Palace Theatre,Play,2024-06-11,£85.00,4.0,73,198
+EVT-1549,The Mousetrap,St Martins Theatre,Play,2024-10-23,25,4.4,323,18
+EVT-1550,The Lion King,Lyceum Theatre,Musical,25-05-2024,65 GBP,4.7,192,166
+EVT-1551,Wicked,Apollo Victoria Theatre,Musical,23/12/2024,120 GBP,4.0,188,116
+EVT-1552,Hamilton,Victoria Palace Theatre,Musical,11-07-2024,75 GBP,4.9,360,94
+EVT-1553,Les Miserables,Sondheim Theatre,Musical,2024-04-17,55,,49,126
+EVT-1554,Phantom of the Opera,Her Majestys,Musical,25/07/2024,75 GBP,4.8,35,178
+EVT-1555,Mamma Mia,Novello Theatre,Musical,13/10/2024,£85.00,4.7,66,186
+EVT-1556,Matilda,Cambridge Theatre,Musical,27-07-2024,85 GBP,3.8,97,5
+EVT-1557,The Book of Mormon,Prince of Wales Theatre,Musical,03/03/2024,£75.00,3.7,140,84
+EVT-1558,Harry Potter,Palace Theatre,Play,16-03-2024,£45.00,3.7,499,70
+EVT-1559,The Mousetrap,St Martins Theatre,Play,24/06/2024,75 GBP,4.0,177,199
+EVT-1560,The Lion King,Lyceum Theatre,Musical,12/02/2024,£95.00,4.6,228,163
+EVT-1561,Wicked,Apollo Victoria Theatre,Musical,15-06-2024,120,,526,42
+EVT-1562,Hamilton,Victoria Palace Theatre,Musical,19-09-2024,35,4.1,211,67
+EVT-1563,Les Miserables,Sondheim Theatre,Musical,08-10-2024,120 GBP,3.7,134,196
+EVT-1564,Phantom of the Opera,Her Majestys Theatre,Musical,2024-02-15,£120,3.7,80,75
+EVT-1565,Mamma Mia,Novello Theatre,Musical,11/07/2024,35,4.5,652,44
+EVT-1566,Matilda,Cambridge Theatre,Musical,11/03/2024,£95.00,4.7,81,182
+EVT-1567,The Book of Mormon,Prince of Wales Theatre,Musical,17-04-2024,25,4.5,123,37
+EVT-1568,Harry Potter,Palace Theatre,Play,2024-06-16,£85,5.0,2,182
+EVT-1569,The Mousetrap,St Martins,Play,08/10/2024,85 GBP,4.0,72,86
+EVT-1570,The Lion King,Lyceum Theatre,Musical,2024-11-18,£85,4.2,161,44
+EVT-1571,Wicked,Apollo Victoria Theatre,Musical,19-08-2024,£35,4.3,60,136
+EVT-1572,Hamilton,Victoria Palace Theatre,Musical,26/05/2024,£65.00,4.2,76,116
+EVT-1573,Les Miserables,Sondheim Theatre,Musical,25/02/2024,£25,4.9,55,133
+EVT-1574,Phantom of the Opera,Her Majestys Theatre,Musical,21-07-2024,£35,4.4,159,124
+EVT-1575,Mamma Mia,Novello Theatre,Musical,04-01-2024,£95.00,3.7,177,143
+EVT-1576,Matilda,Cambridge Theatre,Musical,19-07-2024,£35.00,3.9,79,161
+EVT-1577,The Book of Mormon,Prince of Wales Theatre,Musical,2024-02-25,95,4.1,191,47
+EVT-1578,Harry Potter,Palace Theatre,Play,2024-10-25,85,4.1,334,14
+EVT-1579,The Mousetrap,St Martins Theatre,Play,26/09/2024,55,,33,51
+EVT-1580,The Lion King,Lyceum Theatre,Musical,15/04/2024,65,4.9,1158,73
+EVT-1581,Wicked,Apollo Victoria,Musical,21-09-2024,£120,3.5,47,140
+EVT-1582,Hamilton,Victoria Palace Theatre,Musical,07/04/2024,65 GBP,3.8,750,84
+EVT-1583,Les Miserables,Sondheim Theatre,Musical,2024-10-19,£85.00,3.7,79,182
+EVT-1584,Phantom of the Opera,Her Majestys Theatre,Musical,2024-09-13,£25.00,4.6,91,98
+EVT-1585,Mamma Mia,Novello Theatre,Musical,2024-04-05,35,3.9,44,143
+EVT-1586,Matilda,Cambridge Theatre,Musical,12-09-2024,£95.00,3.8,626,6
+EVT-1587,The Book of Mormon,Prince of Wales Theatre,Musical,08/06/2024,£45.00,4.4,132,16
+EVT-1588,Harry Potter,Palace,Play,2024-02-04,85,4.9,229,152
+EVT-1589,The Mousetrap,St Martins Theatre,Play,2024-08-11,£85.00,4.0,324,165
+EVT-1590,The Lion King,Lyceum Theatre,Musical,24/06/2024,45 GBP,4.8,68,58
+EVT-1591,Wicked,Apollo Victoria Theatre,Musical,08/01/2024,£85.00,4.8,36,103
+EVT-1592,Hamilton,Victoria Palace Theatre,Musical,16/11/2024,85,3.8,362,116
+EVT-1593,Les Miserables,Sondheim Theatre,Musical,05-04-2024,25 GBP,4.2,352,2
+EVT-1594,Phantom of the Opera,Her Majestys Theatre,Musical,2024-03-20,55,4.9,30,123
+EVT-1595,Mamma Mia,Novello Theatre,Musical,18-02-2024,£95,3.6,86,49
+EVT-1596,Matilda,Cambridge Theatre,Musical,15-03-2024,55,5.0,174,115
+EVT-1597,The Book of Mormon,Prince of Wales Theatre,Musical,15/02/2024,£25.00,4.3,116,158
+EVT-1598,Harry Potter,Palace Theatre,Play,2024-08-27,120 GBP,,217,55
+EVT-1599,The Mousetrap,St Martins Theatre,Play,22/05/2024,£55.00,4.5,108,16
+EVT-1000,The Lion King,Lyceum Theatre,Musical,08/11/2024,£85,3.7,11,87
+EVT-1001,Wicked,Apollo Victoria Theatre,Musical,21-06-2024,£65,3.8,40,20
+EVT-1002,Hamilton,Victoria Palace,Musical,2024-06-12,£25,4.1,9,187
+EVT-1003,Les Miserables,Sondheim,Musical,25-04-2024,£45,3.8,13,131
+EVT-1004,Phantom of the Opera,Her Majestys Theatre,Musical,2024-02-26,£120,4.5,116,198
+EVT-1005,Mamma Mia,Novello Theatre,Musical,04-01-2024,95,4.1,46,3
+EVT-1006,Matilda,Cambridge Theatre,Musical,26-02-2024,£75.00,4.9,259,14
+EVT-1007,The Book of Mormon,Prince of Wales Theatre,Musical,25-12-2024,95 GBP,4.6,155,23
+EVT-1008,Harry Potter,Palace Theatre,Play,15/09/2024,£120,,110,128
+EVT-1009,The Mousetrap,St Martins Theatre,Play,19-11-2024,£95,4.7,15,40
+EVT-1010,The Lion King,Lyceum Theatre,Musical,2024-01-16,£85.00,4.5,178,34
+EVT-1011,Wicked,Apollo Victoria Theatre,Musical,01/03/2024,25,3.9,8,14
+EVT-1012,Hamilton,Victoria Palace Theatre,Musical,20-01-2024,45,3.7,185,142
+EVT-1013,Les Miserables,Sondheim Theatre,Musical,19-11-2024,£55.00,4.7,200,133
+EVT-1014,Phantom of the Opera,Her Majestys,Musical,2024-11-26,55 GBP,4.9,63,26
+EVT-1015,Mamma Mia,Novello,Musical,03/09/2024,£120,4.1,50,50
+EVT-1016,Matilda,Cambridge Theatre,Musical,24-06-2024,95,5.0,656,38
+EVT-1017,The Book of Mormon,Prince of Wales Theatre,Musical,17/05/2024,35,5.0,105,86
+EVT-1018,Harry Potter,Palace Theatre,Play,19/01/2024,£65,4.2,160,67
+EVT-1019,The Mousetrap,St Martins Theatre,Play,06-01-2024,85,4.5,153,143
+EVT-1020,The Lion King,Lyceum,Musical,16-06-2024,£25.00,4.5,3,194
+EVT-1021,Wicked,Apollo Victoria Theatre,Musical,09-04-2024,£45,4.9,29,184
+EVT-1022,Hamilton,Victoria Palace Theatre,Musical,03-10-2024,120 GBP,5.0,145,112
+EVT-1023,Les Miserables,Sondheim Theatre,Musical,2024-12-05,£35.00,4.0,85,47
+EVT-1024,Phantom of the Opera,Her Majestys Theatre,Musical,2024-08-01,£45,3.7,457,83
+EVT-1025,Mamma Mia,Novello Theatre,Musical,2024-09-03,£45,4.0,132,162
+EVT-1026,Matilda,Cambridge Theatre,Musical,01/04/2024,£120,4.0,272,194
+EVT-1027,The Book of Mormon,Prince of Wales Theatre,Musical,27/12/2024,£25,3.9,722,108
+EVT-1028,Harry Potter,Palace Theatre,Play,02-11-2024,45 GBP,4.5,399,60
+EVT-1029,The Mousetrap,St Martins Theatre,Play,17-01-2024,£45,3.9,429,123
